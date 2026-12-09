@@ -3,11 +3,14 @@
     "pr": ""
   },
   "model": "opusplan",
-  "skipDangerousModePermissionPrompt": true,
-  "theme": "auto",
-  "editorMode": "vim",
   "statusLine": {
     "type": "command",
     "command": "bash ~/.claude/statusline-command.sh"
+  },
+  "skipDangerousModePermissionPrompt": true,
+  "theme": "auto",
+  "editorMode": "vim",
+  "env": {
+    "FORCE_HYPERLINK": "1"
   }
 }
