@@ -16,3 +16,5 @@
 # Whitelist safe herdr config only:
 .config/herdr/*
 !.config/herdr/config.toml
+.claude/skills/metabase-dashboards
+.claude/skills/.trash/
