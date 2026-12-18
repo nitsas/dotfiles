@@ -15,6 +15,7 @@ Use the exact name the code uses (variable, db column, method, class) in code, c
 - Open PRs with `gh` and assign them to `@me`.
 - Do not hard-wrap PR descriptions. GitHub wraps them.
 - Never rename an existing branch.
+- Create worktrees as `~/.herdr/worktrees/<repo>/<branch-slug>`, one folder per repo, never a flat `~/.herdr/worktrees/<repo>-<topic>`. Or use herdr's `open_worktree` (`prefix+o`) instead of raw `git worktree add`.
 - When you write PR comments, start with "🤖" (and newline) to signify that the comment is written by AI. But don't add a Co-Authored-By line.
 - After you open a PR, keep monitoring it for a few minutes and address any comments and failing checks. Prefer to squash fixes into the commits they fix.
 
