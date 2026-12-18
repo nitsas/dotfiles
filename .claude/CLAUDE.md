@@ -1,7 +1,7 @@
 # Working style
 
 - Verify instead of assuming: read the code or run the command. Ask me when a decision is mine to make.
-- Make the change easy, then make the easy change (Kent Beck). Keep commits atomic.
+- Make the change easy, then make the easy change (Kent Beck).
 
 # Names
 
@@ -9,6 +9,7 @@ Use the exact name the code uses (variable, db column, method, class) in code, c
 
 # Git and PRs
 
+- Prefer to make commits small, easy to review, atomic.
 - Use real newlines in commit messages (`git commit -F -` with a heredoc), never literal `\n`.
 - On commits that contain a migration, start the commit message with "migration: ".
 - Open PRs with `gh` and assign them to `@me`.
