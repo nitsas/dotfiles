@@ -16,6 +16,7 @@ Use the exact name the code uses (variable, db column, method, class) in code, c
 - Do not hard-wrap PR descriptions. GitHub wraps them.
 - Never rename an existing branch.
 - When you write PR comments, start with "🤖" (and newline) to signify that the comment is written by AI. But don't add a Co-Authored-By line.
+- After you open a PR, keep monitoring it for a few minutes and address any comments and failing checks. Prefer to squash fixes into the commits they fix.
 
 # Writing (chat, commits, PRs)
 
