@@ -20,7 +20,7 @@ Use the exact name the code uses (variable, db column, method, class) in code, c
 
 # Writing (chat, commits, PRs)
 
-Use Simplified Technical English (ASD-STE100): short sentences (~20 words), one idea each, active voice, imperative steps, no idioms or phrasal verbs, one term per meaning, keep articles. Dates as DD/MM instead of MM-DD. Code, commands, errors and quotes are exempt.
+Use short sentences, one idea each, active voice, one term per meaning, commands, errors and quotes are exempt.
 
 # Answers
 
