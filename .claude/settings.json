@@ -1,4 +1,7 @@
 {
+  "env": {
+    "FORCE_HYPERLINK": "1"
+  },
   "attribution": {
     "pr": ""
   },
@@ -7,10 +10,19 @@
     "type": "command",
     "command": "bash ~/.claude/statusline-command.sh"
   },
+  "enabledPlugins": {
+    "superpowers@claude-plugins-official": true,
+    "ponytail@ponytail": true
+  },
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    }
+  },
   "skipDangerousModePermissionPrompt": true,
   "theme": "auto",
-  "editorMode": "vim",
-  "env": {
-    "FORCE_HYPERLINK": "1"
-  }
+  "editorMode": "vim"
 }
